@@ -17,14 +17,14 @@
           "date": "2026-10-04"
         },
         {
-          "type": "registrationClose",
-          "series": "Series 1",
-          "date": "2026-11-14"
-        },
-        {
           "type": "test",
           "series": "Series 1",
           "date": "2026-11-17"
+        },
+        {
+          "type": "registrationClose",
+          "series": "Series 1",
+          "date": "2026-11-19"
         },
         {
           "type": "registrationOpen",
