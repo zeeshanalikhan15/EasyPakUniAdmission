@@ -61,16 +61,16 @@
           "endDate": "2026-06-21"
         },
         {
-          "type": "applicationClose",
-          "date": "2026-07-16"
-        },
-        {
           "type": "merit",
           "date": "2026-07-24"
         },
         {
           "type": "classes",
           "date": "2026-09-14"
+        },
+        {
+          "type": "applicationClose",
+          "date": "2026-12-27"
         }
       ]
     }
